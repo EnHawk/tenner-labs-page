@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tenner Labs™ — Automotive, Robotics &amp; Electronics Portfolio</title>
+  <meta name="description" content="Tenner Labs™ engineers next-generation 800V battery packs, SiC power semiconductors, AI automotive MCUs, solar-integrated vehicles, enhanced protection systems, and hydrogen powertrains." />
+  <link rel="icon" type="image/svg+xml" href="assets/tenner-labs-mark.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Tenner Labs™ Home">
+        <img src="assets/tenner-labs-logo.svg" alt="Tenner Labs™" class="brand-logo brand-logo-light" width="172" height="50" />
+        <img src="assets/tenner-labs-logo-dark.svg" alt="Tenner Labs™" class="brand-logo brand-logo-dark" width="172" height="50" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#disciplines">Disciplines</a>
+        <a href="#projects">Projects</a>
+        <a href="#hydrogen">Hydrogen Case Studies</a>
+        <a href="#standards">Lab &amp; Rigor</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <span class="theme-icon-sun" aria-hidden="true">&#9728;</span>
+          <span class="theme-icon-moon" aria-hidden="true">&#9790;</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Partner With Us</a>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav class="container mobile-nav" aria-label="Mobile Navigation">
+        <a href="#disciplines">Disciplines</a>
+        <a href="#projects">Projects</a>
+        <a href="#hydrogen">Hydrogen Case Studies</a>
+        <a href="#standards">Lab &amp; Rigor</a>
+        <a href="#contact" class="btn btn-primary mobile-cta">Partner With Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal="up">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Automotive &bull; Robotics &bull; Electronics</span>
+          </div>
+          <h1>Engineering Intelligence for the Physical Future.</h1>
+          <p class="hero-lead">
+            Tenner Labs&trade; unites 800V SiC power electronics, AI-integrated automotive microchips, solar-body mobility, enhanced protection architectures, and hydrogen propulsion&mdash;to <strong>empower the future together</strong>.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">Explore Portfolio <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+            <a href="#hydrogen" class="btn btn-outline">Hydrogen Case Studies</a>
+          </div>
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Power Architecture</dt>
+              <dd>800V SiC</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Compute Latency</dt>
+              <dd>&lt; 4.2 ms</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Safety Standard</dt>
+              <dd>ASIL-D</dd>
+            </div>
+            <div class="metric-item">
+              <dt>H&#8322; Storage</dt>
+              <dd>700 bar</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media-card" data-reveal="right" data-delay="120">
+          <div class="hero-image-wrap">
+            <img src="assets/images/hero-lab.jpg" alt="Tenner Labs™ automotive, robotics, and electronics engineering test bench" loading="eager" />
+          </div>
+          <div class="hero-card-caption">
+            <div>
+              <span class="caption-label">R&amp;D Lab Convergence</span>
+              <p>Hardware-in-the-Loop validation bridging power silicon, embedded AI controllers, and robotic actuation.</p>
+            </div>
+            <span class="badge badge-accent">Concept &rarr; SOP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Domain Convergence -->
+    <section id="disciplines" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-tag">01 / Cross-Domain Convergence</span>
+            <h2>Three Verticals. One Integrated Stack.</h2>
+          </div>
+          <p class="section-subtitle">
+            Modern vehicles and autonomous machines fail at subsystem seams. Our teams co-design silicon, firmware, high-voltage power, and mechanical structures together.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" data-reveal="up" data-delay="0">
+            <span class="pillar-num">01 / AUTOMOTIVE</span>
+            <h3>Powertrain, Zonal E/E &amp; Clean Mobility</h3>
+            <p>800V battery packs, SiC traction inverters, integrated solar body panels, and hydrogen fuel-cell integration engineered for thermal and crash resilience.</p>
+          </article>
+          <article class="pillar-card" data-reveal="up" data-delay="100">
+            <span class="pillar-num">02 / ROBOTICS</span>
+            <h3>Autonomous Control &amp; Safety Actuation</h3>
+            <p>Deterministic motion loops, AI-assisted perception pipelines, and collaborative robotic cells built for factory automation and mobile autonomy.</p>
+          </article>
+          <article class="pillar-card" data-reveal="up" data-delay="200">
+            <span class="pillar-num">03 / ELECTRONICS</span>
+            <h3>Custom Silicon, AI MCUs &amp; Protection</h3>
+            <p>Automotive-grade microchips, sub-microsecond solid-state eFuses, galvanic isolation monitors, and multi-layer high-power PCBAs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Grid -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header header-with-filters" data-reveal="up">
+          <div>
+            <span class="section-tag">02 / Engineering Portfolio</span>
+            <h2>Featured Programs &amp; Breakthroughs</h2>
+            <p class="section-subtitle">Select a discipline to filter projects or inspect any technical brief.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+            <button type="button" class="filter-btn" data-filter="automotive" role="tab" aria-selected="false">Automotive</button>
+            <button type="button" class="filter-btn" data-filter="electronics" role="tab" aria-selected="false">Electronics</button>
+            <button type="button" class="filter-btn" data-filter="robotics" role="tab" aria-selected="false">Robotics</button>
+            <button type="button" class="filter-btn" data-filter="clean-energy" role="tab" aria-selected="false">Solar &amp; H&#8322;</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hydrogen Power Case Studies -->
+    <section id="hydrogen" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <div>
+            <span class="section-tag">03 / Deep-Dive Case Studies</span>
+            <h2>Hydrogen Power for Future-Generation Vehicles</h2>
+          </div>
+          <p class="section-subtitle">
+            Real-world architectural implementations combining 700-bar storage, proton-exchange membrane (PEM) stacks, and 800V hybrid buffers across heavy mobility and autonomous fleets.
+          </p>
+        </div>
+
+        <div class="h2-layout">
+          <div class="h2-visual-panel" data-reveal="left">
+            <div class="h2-image-wrap">
+              <img src="assets/images/project-hydrogen.jpg" alt="Hydrogen fuel-cell powertrain architecture showing 700-bar tanks and PEM stack" loading="lazy" />
+            </div>
+            <div class="h2-pipeline" aria-label="Hydrogen powertrain energy flow">
+              <div class="pipe-node">
+                <span class="pipe-step">01</span>
+                <strong>700-Bar H&#8322; Tanks</strong>
+                <small>Type-IV Carbon Composite</small>
+              </div>
+              <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pipe-node">
+                <span class="pipe-step">02</span>
+                <strong>PEM Fuel Cell</strong>
+                <small>Closed-Loop Thermal Stack</small>
+              </div>
+              <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pipe-node">
+                <span class="pipe-step">03</span>
+                <strong>800V SiC Buffer</strong>
+                <small>Peak Regen &amp; Boost</small>
+              </div>
+              <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pipe-node">
+                <span class="pipe-step">04</span>
+                <strong>e-Axle Drive</strong>
+                <small>Zero Tailpipe Emission</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="h2-case-panel" data-reveal="right" data-delay="100">
+            <div class="h2-tabs" role="tablist" aria-label="Hydrogen vehicle case studies">
+              <button type="button" class="h2-tab is-active" data-case="freight" role="tab" aria-selected="true">Long-Haul Freight</button>
+              <button type="button" class="h2-tab" data-case="robotics-fleet" role="tab" aria-selected="false">Autonomous Port Fleet</button>
+              <button type="button" class="h2-tab" data-case="transit" role="tab" aria-selected="false">Solar-H&#8322; Transit</button>
+            </div>
+            <div id="h2-case-content" class="h2-case-body">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Standards & Lab Verification -->
+    <section id="standards" class="section section-alt">
+      <div class="container">
+        <div class="standards-card" data-reveal="up">
+          <div class="standards-copy">
+            <span class="section-tag">04 / Verification &amp; Compliance</span>
+            <h2>Engineered for Production Safety &amp; Reliability</h2>
+            <p>
+              Every microcontroller board, 800V battery module, and hydrogen valve controller undergoes automated Hardware-in-the-Loop (HIL) fault injection, thermal cycling, and EMC pre-compliance testing in our labs.
+            </p>
+          </div>
+          <div class="standards-badges">
+            <div class="std-badge" data-reveal="scale" data-delay="0">
+              <strong>ISO 26262</strong>
+              <span>ASIL-D Functional Safety</span>
+            </div>
+            <div class="std-badge" data-reveal="scale" data-delay="60">
+              <strong>AEC-Q100</strong>
+              <span>Automotive Silicon Grade</span>
+            </div>
+            <div class="std-badge" data-reveal="scale" data-delay="120">
+              <strong>UN ECE R134</strong>
+              <span>Hydrogen System Safety</span>
+            </div>
+            <div class="std-badge" data-reveal="scale" data-delay="180">
+              <strong>IPC-A-610 C3</strong>
+              <span>High-Reliability PCBA</span>
+            </div>
+            <div class="std-badge" data-reveal="scale" data-delay="240">
+              <strong>ISO 21434</strong>
+              <span>Vehicle Cybersecurity</span>
+            </div>
+            <div class="std-badge" data-reveal="scale" data-delay="300">
+              <strong>HIL + EMC</strong>
+              <span>In-House Validation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Partnership Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal="left">
+          <span class="section-tag">05 / Collaborate</span>
+          <h2>Let&rsquo;s Empower the Future Together.</h2>
+          <p>
+            Whether you are scaling an 800V EV platform, co-developing custom AI automotive silicon, or piloting hydrogen powertrains, share your target scope and our principal engineers will respond with a technical assessment.
+          </p>
+          <ul class="contact-highlights">
+            <li>Co-engineering &amp; Turnkey Hardware/Firmware Delivery</li>
+            <li>Rapid Silicon-to-HIL Prototyping &amp; Compliance Readiness</li>
+            <li>Dedicated Automotive, Robotics &amp; Clean-Energy Teams</li>
+          </ul>
+        </div>
+
+        <form id="partner-form" class="contact-form" data-reveal="right" data-delay="100" novalidate>
+          <div class="form-group">
+            <label class="form-label">Select Domain(s)</label>
+            <div class="chip-select-group">
+              <label class="chip-check"><input type="checkbox" name="domain" value="Automotive" checked /><span>Automotive</span></label>
+              <label class="chip-check"><input type="checkbox" name="domain" value="Robotics" /><span>Robotics</span></label>
+              <label class="chip-check"><input type="checkbox" name="domain" value="Electronics &amp; Silicon" /><span>Electronics &amp; Silicon</span></label>
+              <label class="chip-check"><input type="checkbox" name="domain" value="Hydrogen &amp; Solar" /><span>Hydrogen &amp; Solar</span></label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="partner-name" class="form-label">Name &amp; Organization</label>
+              <input id="partner-name" name="name" type="text" placeholder="Alex Mercer — Horizon Mobility" required />
+            </div>
+            <div class="form-group">
+              <label for="partner-email" class="form-label">Work Email</label>
+              <input id="partner-email" name="email" type="email" placeholder="alex@horizonmobility.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="partner-stage" class="form-label">Program Maturity</label>
+            <select id="partner-stage" name="stage">
+              <option value="Feasibility / R&D">Feasibility &amp; Architecture R&amp;D</option>
+              <option value="Prototype & HIL">Functional Prototype &amp; HIL Testing</option>
+              <option value="Production Scale">Production Validation &amp; SOP Scale</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="partner-brief" class="form-label">Technical Summary</label>
+            <textarea id="partner-brief" name="brief" rows="3" placeholder="Tell us about your voltage platform, target compute/AI workload, or vehicle integration goals..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Engineering Briefing <span class="btn-arrow" aria-hidden="true">&rarr;</span></button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/tenner-labs-logo.svg" alt="Tenner Labs™" class="brand-logo brand-logo-light" width="144" height="42" />
+        <img src="assets/tenner-labs-logo-dark.svg" alt="Tenner Labs™" class="brand-logo brand-logo-dark" width="144" height="42" />
+        <p>Thriving in automotive, robotics, and electronics to empower the future together.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#disciplines">Disciplines</a>
+        <a href="#projects">Projects</a>
+        <a href="#hydrogen">Hydrogen Case Studies</a>
+        <a href="#standards">Standards</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-meta">
+        <span>&copy; 2026 Tenner Labs&trade;. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="section-tag"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close technical brief">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div id="modal-metrics" class="modal-metrics-row"></div>
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h4>Engineering Challenge</h4>
+            <p id="modal-challenge"></p>
+          </div>
+          <div class="modal-block">
+            <h4>System Architecture</h4>
+            <p id="modal-architecture"></p>
+          </div>
+          <div class="modal-block">
+            <h4>Validation &amp; Impact</h4>
+            <p id="modal-impact"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
